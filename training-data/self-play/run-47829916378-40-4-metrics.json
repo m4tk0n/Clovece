@@ -1,0 +1,42 @@
+{
+  "format": "clovece-ai-self-play-report",
+  "formatVersion": 2,
+  "weightSchemaVersion": 3,
+  "weightKeys": [
+    "progressToGoal",
+    "finishPiece",
+    "captureOpponent",
+    "protectOwn",
+    "threatenOpponent",
+    "deployPiece",
+    "homeProgress",
+    "bonusContinuation",
+    "startFieldRisk",
+    "flexibility"
+  ],
+  "createdAt": "2026-12-07T13:23:02.061Z",
+  "seed": 47829916378,
+  "gamesRequested": 250,
+  "gamesCompleted": 250,
+  "gamesTruncated": 0,
+  "playerCount": 4,
+  "boardSize": 40,
+  "explorationTemperature": 4,
+  "decisions": 105345,
+  "winsByPlayer": [
+    70,
+    68,
+    60,
+    52
+  ],
+  "averageActions": 421.38,
+  "averageGameTurns": 402.75,
+  "placements": [
+    250,
+    250,
+    250,
+    250
+  ],
+  "gamesProcessed": 250,
+  "runId": "1796649782061-2490"
+}
